@@ -19,7 +19,7 @@ const Index = () => {
       {/* Hero Section */}
       <main className="">
 
-      <section className="hero-squirrel w-[90%] h- mx-auto my-6 rounded-xl shadow-card py-16 animate-[fadeIn_0.8s_ease-out_0.2s_both] max-h-140">
+      <section className="hero-squirrel w-full sm:w-[90%] sm:mx-auto my-6 rounded-xl shadow-card py-8 sm:py-16 animate-[fadeIn_0.8s_ease-out_0.2s_both] max-h-140">
         
         <div
           className="
@@ -33,7 +33,7 @@ const Index = () => {
         >
           <div className="grid gap-8 md:items-center">
             <div className="space-y-6 animate-fade-in">
-              <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-md font-semibold text-primary w-max-content">
+              <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 md:px-4 md:py-2 text-md font-semibold text-primary w-max-content whitespace-nowrap px-2 py-1 md:text-base text-sm">
                 <Shield className="h-4 w-4" />
                 Protecting British Wildlife Since 2010
               </div>
